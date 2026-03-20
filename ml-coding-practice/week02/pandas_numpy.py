@@ -90,4 +90,11 @@ print(sample.reset_index())
 
 print(sample_df.reset_index(drop=True))
 
-print(sample_df.set)
+print(sample_df.set_index('var_1'))
+
+
+print(sample.describe())
+print(sample_df.std())
+print(sample_df.agg(['count', 'mean', 'std', 'min', 'max']))
+
+file_url = 'https://media.git'
