@@ -86,4 +86,7 @@ condition = (
 winner_df = df[condition]
 print(winner_df)
 
-print(sample.d)
+print(sample.reset_index())
+
+print(sample_df.reset_index(drop=True))
+
