@@ -73,3 +73,11 @@ data = {
 }
 df = pd.DataFrame(data)
 print(df.head())
+
+# 필터링 조건 설정
+condition = (
+    (df['comment_length'] >= 100) &
+    (df['likes'] >= 20) &
+    (~df['likes']) &
+    (df['has_image'])
+)
