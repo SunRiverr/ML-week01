@@ -61,4 +61,4 @@ print((netfilx['release_year'] > 2015) & (netfilx['type'] == 'TV Show'))
 more2015_tv = netfilx[(netfilx['release_year'] > 2015) & (netfilx['type'] == 'TV Show')]
 print(more2015_tv.head())
 
-more2015_or_tv = netfilx[()]
+more2015_or_tv = netfilx[(netfilx['release_year'] > 2015)]
