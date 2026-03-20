@@ -46,4 +46,4 @@ print(sample_df.drop(['a','b','c'], axis=0))
 netfilx = pd,read_csv('2.1.1.netflix.csv')
 print(netfilx.head())
 
-print(netfilx)
+print(netfilx['release_year'])
