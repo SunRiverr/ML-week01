@@ -62,3 +62,10 @@ more2015_tv = netfilx[(netfilx['release_year'] > 2015) & (netfilx['type'] == 'TV
 print(more2015_tv.head())
 
 more2015_or_tv = netfilx[(netfilx['release_year'] > 2015) | (netfilx['type'] == 'TV show')]
+print(more2015_or_tv.head())
+
+data = {
+    'name': ['Alice', 'Bob', 'Charlie', 'David', 'Eve', 'Frank', 'Grace', 'hannah'],
+    'comment_length': [150, 200, 50, 300, 120, 180, 75, 160],
+    
+}
