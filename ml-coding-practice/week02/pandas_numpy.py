@@ -43,9 +43,11 @@ print(sample_df.drop(['var_1','var_3'], axis=1))
 print(sample_df.drop(['var_1','var_2'], axis=1))
 print(sample_df.drop(['a','b','c'], axis=0))
 
-netfilx = pd,read_csv('2.1.1.netflix.csv')
+netfilx = pd.read_csv('2.1.1.netflix.csv')
 print(netfilx.head())
 
 print(netfilx['release_year'])
 print(netfilx['release_year'] > 2015)
 
+more2015 = netfilx[netfilx['release_year'] > 2015]
+print(more2015.head(10))
